@@ -1,0 +1,224 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.85,0:00:18.64,Default,,0,0,0,,Ohhhhhhhh…
+Dialogue: 0,0:00:19.52,0:00:22.02,Default,,0,0,0,,Ohhhhhh…
+Dialogue: 0,0:00:23.02,0:00:28.85,Default,,0,0,0,,Ohhhhhh…
+Dialogue: 0,0:00:30.15,0:00:32.32,Default,,0,0,0,,Ohhhh…
+Dialogue: 0,0:00:32.40,0:00:38.23,Default,,0,0,0,,Ohhhhhh…
+Dialogue: 0,0:00:42.35,0:00:43.64,Default,,0,0,0,,Ohhhhhhh…
+Dialogue: 0,0:00:44.31,0:00:45.23,Default,,0,0,0,,Igigi!
+Dialogue: 0,0:00:45.98,0:00:46.90,Default,,0,0,0,,Igi!
+Dialogue: 0,0:00:48.02,0:00:48.94,Default,,0,0,0,,Ohhh.
+Dialogue: 0,0:00:50.44,0:00:53.19,Default,,0,0,0,,No, no no! Just wait! What are you gonna\Ndo?! Listen, don't eat me! I'm not very
+Dialogue: 0,0:00:53.27,0:00:56.02,Default,,0,0,0,,tasty, believe me! Just-\Njust calm down for a second!
+Dialogue: 0,0:00:56.10,0:00:58.85,Default,,0,0,0,,Ohhhh…
+Dialogue: 0,0:00:59.65,0:01:02.28,Default,,0,0,0,,- Ohhhh…\N- Listen, let's just talk this out, get to
+Dialogue: 0,0:01:02.35,0:01:04.98,Default,,0,0,0,,know each other better! Uh, what can we\Ntalk about…? Tasty foods? Maybe you'd like
+Dialogue: 0,0:01:05.06,0:01:07.69,Default,,0,0,0,,ramen? Personally, I love tonkotsu-shoyu\Nramen it’s so tasty…
+Dialogue: 0,0:01:07.77,0:01:10.44,Default,,0,0,0,,Igi.
+Dialogue: 0,0:02:55.44,0:02:58.44,Default,,0,0,0,,Chairman, seems a daemon\Nescaped and is rampaging.
+Dialogue: 0,0:02:59.23,0:03:00.65,Default,,0,0,0,,It attacked our researchers.
+Dialogue: 0,0:03:05.02,0:03:09.15,Default,,0,0,0,,You see? I told you. Daemons like you\Nare a danger to human beings just by
+Dialogue: 0,0:03:09.23,0:03:13.73,Default,,0,0,0,,- existing!\N- Ah… Annah…
+Dialogue: 0,0:03:13.81,0:03:19.56,Default,,0,0,0,,- Ohhhhhhhhh…\N- That hurts… Let us go!
+Dialogue: 0,0:03:19.65,0:03:25.44,Default,,0,0,0,,Ohhhhhhhhh…
+Dialogue: 0,0:03:26.81,0:03:28.56,Default,,0,0,0,,Ohhhh…
+Dialogue: 0,0:03:29.44,0:03:32.40,Default,,0,0,0,,Ohhhh.
+Dialogue: 0,0:03:32.48,0:03:35.48,Default,,0,0,0,,- Do you… hate humans?\N- Ohhhhh…
+Dialogue: 0,0:03:36.19,0:03:37.86,Default,,0,0,0,,Ohhhhh…
+Dialogue: 0,0:03:44.85,0:03:45.77,Default,,0,0,0,,Ohhhhh…
+Dialogue: 0,0:03:48.65,0:03:50.94,Default,,0,0,0,,- Ohhhhh…\N- These are good
+Dialogue: 0,0:03:51.02,0:03:53.77,Default,,0,0,0,,people. They won't hurt you.
+Dialogue: 0,0:03:53.85,0:03:55.43,Default,,0,0,0,,Ohhhhhh…
+Dialogue: 0,0:03:56.23,0:03:59.44,Default,,0,0,0,,- Ohhhhh.\N- So please, let them go.
+Dialogue: 0,0:04:00.27,0:04:01.44,Default,,0,0,0,,Ohhh…
+Dialogue: 0,0:04:04.02,0:04:08.52,Default,,0,0,0,,- Ohhhhhhhhh…\N- No way! It obeyed his orders?!
+Dialogue: 0,0:04:10.10,0:04:11.18,Default,,0,0,0,,Ohhhh…
+Dialogue: 0,0:04:15.56,0:04:16.56,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:04:18.44,0:04:21.15,Default,,0,0,0,,Ohhhhhh…
+Dialogue: 0,0:04:21.23,0:04:23.27,Default,,0,0,0,,Run!
+Dialogue: 0,0:04:23.35,0:04:24.23,Default,,0,0,0,,You okay?
+Dialogue: 0,0:04:24.31,0:04:28.35,Default,,0,0,0,,People are beginning to panic.\NNow's our chance to save Anna.
+Dialogue: 0,0:04:33.60,0:04:35.68,Default,,0,0,0,,I know a route we can\Nuse to get there safely.
+Dialogue: 0,0:04:51.19,0:04:53.86,Default,,0,0,0,,Chairman, are you injured?
+Dialogue: 0,0:04:53.94,0:04:56.02,Default,,0,0,0,,Let's evacuate this building immediately.
+Dialogue: 0,0:04:56.10,0:04:57.68,Default,,0,0,0,,It's my fault.
+Dialogue: 0,0:04:57.77,0:05:00.31,Default,,0,0,0,,I realize now I should've\Nmade sure that she'd died.
+Dialogue: 0,0:05:02.31,0:05:04.44,Default,,0,0,0,,Ohhhhhh…
+Dialogue: 0,0:05:07.90,0:05:12.32,Default,,0,0,0,,- Ohhhhhhhh…\N- Help! Somebody help!
+Dialogue: 0,0:05:12.40,0:05:16.86,Default,,0,0,0,,Ohh…
+Dialogue: 0,0:05:17.98,0:05:18.90,Default,,0,0,0,,Ohhhh
+Dialogue: 0,0:05:20.65,0:05:21.57,Default,,0,0,0,,Ohhhh!
+Dialogue: 0,0:05:22.23,0:05:23.15,Default,,0,0,0,,Ohhhhh…
+Dialogue: 0,0:05:23.85,0:05:24.77,Default,,0,0,0,,Uh… Ahhhhh!
+Dialogue: 0,0:05:28.81,0:05:30.44,Default,,0,0,0,,Ohhh!
+Dialogue: 0,0:05:32.52,0:05:33.44,Default,,0,0,0,,Ohhhhh…
+Dialogue: 0,0:05:35.85,0:05:37.02,Default,,0,0,0,,Ohhhh…
+Dialogue: 0,0:05:39.31,0:05:40.69,Default,,0,0,0,,Bring it on, then!
+Dialogue: 0,0:05:40.77,0:05:44.44,Default,,0,0,0,,Ohhhhhhhhh…
+Dialogue: 0,0:05:45.52,0:05:46.52,Default,,0,0,0,,- Huuuupiee.\N- Hupy.
+Dialogue: 0,0:05:46.60,0:05:47.64,Default,,0,0,0,,Oh…
+Dialogue: 0,0:05:49.56,0:05:50.48,Default,,0,0,0,,{\an8}Knock her out.
+Dialogue: 0,0:05:51.44,0:05:55.73,Default,,0,0,0,,- Huuuupiee.\N- Ohhh, ohhh…
+Dialogue: 0,0:05:55.81,0:05:59.02,Default,,0,0,0,,Ohhhhh, ohhh…
+Dialogue: 0,0:06:00.94,0:06:01.94,Default,,0,0,0,,Ohhh…
+Dialogue: 0,0:06:02.02,0:06:02.90,Default,,0,0,0,,Yagi! Now!
+Dialogue: 0,0:06:02.98,0:06:03.90,Default,,0,0,0,,Right!
+Dialogue: 0,0:06:04.44,0:06:11.36,Default,,0,0,0,,Ohhhhhh… Ohhhhhhhhhhhhhh… Ohhhhh…
+Dialogue: 0,0:06:21.40,0:06:22.90,Default,,0,0,0,,She is as I remember…
+Dialogue: 0,0:06:23.44,0:06:25.61,Default,,0,0,0,,She was on display in the tank in the\Nlobby. I have no clue how she got out- uh
+Dialogue: 0,0:06:25.69,0:06:27.86,Default,,0,0,0,,sir!
+Dialogue: 0,0:06:30.44,0:06:31.36,Default,,0,0,0,,Chairman…!
+Dialogue: 0,0:06:43.69,0:06:44.61,Default,,0,0,0,,Anna?
+Dialogue: 0,0:06:46.77,0:06:47.85,Default,,0,0,0,,Annah!
+Dialogue: 0,0:06:48.40,0:06:50.23,Default,,0,0,0,,It's Anna! There she is!
+Dialogue: 0,0:06:51.40,0:06:53.94,Default,,0,0,0,,Annah! Aaannah!
+Dialogue: 0,0:06:54.02,0:06:55.48,Default,,0,0,0,,Annanah!
+Dialogue: 0,0:06:55.56,0:06:57.60,Default,,0,0,0,,I sure missed you!\NWe're here to save you!
+Dialogue: 0,0:06:57.69,0:06:59.69,Default,,0,0,0,,Anna! Aannah!
+Dialogue: 0,0:06:59.77,0:07:01.77,Default,,0,0,0,,- Did they hurt you at all?\N- Nannan!
+Dialogue: 0,0:07:02.94,0:07:04.32,Default,,0,0,0,,Well, you are the cutest\Nthing in the world, after all!
+Dialogue: 0,0:07:04.40,0:07:05.78,Default,,0,0,0,,- Annah!\N- Annah. Annah.
+Dialogue: 0,0:07:05.85,0:07:07.18,Default,,0,0,0,,Good for you.
+Dialogue: 0,0:07:07.27,0:07:09.52,Default,,0,0,0,,You hungry? We gotta stuff you till\Nyou're full, Anna! You're so cute!
+Dialogue: 0,0:07:09.60,0:07:11.98,Default,,0,0,0,,- Ichinose, can you remove that barrier?\N- Annahnah. Nah, annah! Annanah. Annah.
+Dialogue: 0,0:07:12.06,0:07:14.44,Default,,0,0,0,,Oh! Yeah, yeah, yeah!
+Dialogue: 0,0:07:14.52,0:07:16.90,Default,,0,0,0,,Uh, well, uh… actually, it has a lot of\Nlocks on it, so it's going to take some
+Dialogue: 0,0:07:16.98,0:07:19.81,Default,,0,0,0,,time.
+Dialogue: 0,0:07:23.44,0:07:24.36,Default,,0,0,0,,Kaede?
+Dialogue: 0,0:07:25.44,0:07:26.65,Default,,0,0,0,,I knew it was you.
+Dialogue: 0,0:07:27.65,0:07:28.57,Default,,0,0,0,,Grandpa…!
+Dialogue: 0,0:07:33.10,0:07:35.39,Default,,0,0,0,,Kaede, how've you been?
+Dialogue: 0,0:07:36.19,0:07:38.23,Default,,0,0,0,,Fine. How about you?
+Dialogue: 0,0:07:43.10,0:07:44.39,Default,,0,0,0,,No way! You!
+Dialogue: 0,0:07:44.48,0:07:46.98,Default,,0,0,0,,Hello, kid. What are you doing here?
+Dialogue: 0,0:07:48.31,0:07:52.23,Default,,0,0,0,,So you came here to take the\Nstorage daemon away, is that right?
+Dialogue: 0,0:07:52.31,0:07:56.48,Default,,0,0,0,,I just don't think that it's a very good\Nidea to keep Anna separated from Kento.
+Dialogue: 0,0:07:56.56,0:07:57.48,Default,,0,0,0,,Why's that?
+Dialogue: 0,0:07:58.02,0:08:02.19,Default,,0,0,0,,When Anna's mind becomes unstable,\Nher abilities get out of control.
+Dialogue: 0,0:08:02.77,0:08:03.65,Default,,0,0,0,,It's dangerous.
+Dialogue: 0,0:08:04.23,0:08:06.31,Default,,0,0,0,,Then let's kill her before that happens.
+Dialogue: 0,0:08:12.73,0:08:14.98,Default,,0,0,0,,I guess… we're not on the same page.
+Dialogue: 0,0:08:16.19,0:08:18.02,Default,,0,0,0,,No. We are not.
+Dialogue: 0,0:08:18.94,0:08:19.94,Default,,0,0,0,,Capture her.
+Dialogue: 0,0:08:21.73,0:08:22.73,Default,,0,0,0,,Igisu!
+Dialogue: 0,0:08:22.81,0:08:23.73,Default,,0,0,0,,Igie!
+Dialogue: 0,0:08:32.73,0:08:33.65,Default,,0,0,0,,Nobody move!
+Dialogue: 0,0:08:36.85,0:08:39.35,Default,,0,0,0,,Huuuupiee.
+Dialogue: 0,0:08:39.44,0:08:41.94,Default,,0,0,0,,Let me do my job. I'll\Nkeep this place safe.
+Dialogue: 0,0:08:47.48,0:08:51.65,Default,,0,0,0,,Hold your breath! If you inhale her\Nscale powder, you'll fall asleep.
+Dialogue: 0,0:08:55.27,0:08:57.35,Default,,0,0,0,,{\an8}That's it. It's just you left.
+Dialogue: 0,0:08:57.90,0:08:58.82,Default,,0,0,0,,What now?
+Dialogue: 0,0:09:11.85,0:09:14.77,Default,,0,0,0,,Huuuupiee.
+Dialogue: 0,0:09:14.85,0:09:16.43,Default,,0,0,0,,It's a waste of time.
+Dialogue: 0,0:09:29.27,0:09:30.40,Default,,0,0,0,,What the-?!
+Dialogue: 0,0:09:30.48,0:09:31.44,Default,,0,0,0,,Huuupy.
+Dialogue: 0,0:09:32.98,0:09:36.65,Default,,0,0,0,,I was right! There's no\Nglittery powder falling around you!
+Dialogue: 0,0:09:37.44,0:09:40.61,Default,,0,0,0,,She's avoiding this spot so\Nthat you won't fall asleep, too!
+Dialogue: 0,0:09:41.73,0:09:43.48,Default,,0,0,0,,You're quite clever, aren't you, kid?!
+Dialogue: 0,0:09:57.35,0:09:58.23,Default,,0,0,0,,Annah…
+Dialogue: 0,0:10:02.06,0:10:04.23,Default,,0,0,0,,It’s useless! Just go to sleep!
+Dialogue: 0,0:10:04.94,0:10:05.86,Default,,0,0,0,,Annah!
+Dialogue: 0,0:10:11.02,0:10:13.02,Default,,0,0,0,,I told you it's a waste of time!
+Dialogue: 0,0:10:15.02,0:10:16.65,Default,,0,0,0,,Hupy, wind around him.
+Dialogue: 0,0:10:17.77,0:10:18.85,Default,,0,0,0,,Move in and put him down!
+Dialogue: 0,0:10:19.85,0:10:22.02,Default,,0,0,0,,Huuuupiee.
+Dialogue: 0,0:10:23.44,0:10:25.65,Default,,0,0,0,,Just breathe! You’ll suffocate.
+Dialogue: 0,0:10:26.23,0:10:28.40,Default,,0,0,0,,No! If I fall asleep now, then\NI'll lose my chance to save Anna!
+Dialogue: 0,0:10:28.48,0:10:30.65,Default,,0,0,0,,Pieee.
+Dialogue: 0,0:10:31.65,0:10:33.23,Default,,0,0,0,,Anna… Anna!
+Dialogue: 0,0:10:34.44,0:10:35.36,Default,,0,0,0,,Anna…
+Dialogue: 0,0:10:42.98,0:10:43.81,Default,,0,0,0,,What in the hell?!
+Dialogue: 0,0:10:53.69,0:10:54.61,Default,,0,0,0,,Anna!
+Dialogue: 0,0:10:56.60,0:10:59.43,Default,,0,0,0,,Vaaannahhhhhhh!
+Dialogue: 0,0:11:04.69,0:11:06.40,Default,,0,0,0,,Whoa! What's that?
+Dialogue: 0,0:11:12.02,0:11:13.60,Default,,0,0,0,,Vaaannahhhh!
+Dialogue: 0,0:11:15.35,0:11:16.64,Default,,0,0,0,,Vaaannahhh!
+Dialogue: 0,0:11:18.48,0:11:19.40,Default,,0,0,0,,Huuu…
+Dialogue: 0,0:11:23.40,0:11:24.32,Default,,0,0,0,,Anna…
+Dialogue: 0,0:11:27.23,0:11:29.40,Default,,0,0,0,,Vaaannarrrrrr!
+Dialogue: 0,0:11:40.06,0:11:43.23,Default,,0,0,0,,Vannahhhhhhhhh!
+Dialogue: 0,0:12:13.44,0:12:15.44,Default,,0,0,0,,Vannahhhhhhhhh!
+Dialogue: 0,0:12:29.65,0:12:31.61,Default,,0,0,0,,Vaaannahhhhhh!
+Dialogue: 0,0:12:44.27,0:12:46.60,Default,,0,0,0,,Vaaannahhhhhh!
+Dialogue: 0,0:12:51.94,0:12:52.86,Default,,0,0,0,,Vaaah!
+Dialogue: 0,0:12:56.44,0:12:58.86,Default,,0,0,0,,Vannahhhhhh!
+Dialogue: 0,0:13:03.06,0:13:05.02,Default,,0,0,0,,Vaaannahhhhh!
+Dialogue: 0,0:13:12.31,0:13:13.23,Default,,0,0,0,,Run!
+Dialogue: 0,0:13:14.10,0:13:21.02,Default,,0,0,0,,Vaaaaaannahhhhhhhh!
+Dialogue: 0,0:13:31.02,0:13:31.94,Default,,0,0,0,,Anna…
+Dialogue: 0,0:13:37.77,0:13:40.60,Default,,0,0,0,,Anna! You've evolved.
+Dialogue: 0,0:13:40.69,0:13:43.44,Default,,0,0,0,,Wow! You're so cool!
+Dialogue: 0,0:13:44.02,0:13:44.85,Default,,0,0,0,,Annah…
+Dialogue: 0,0:13:48.81,0:13:50.48,Default,,0,0,0,,What's wrong, Anna?
+Dialogue: 0,0:13:51.90,0:13:57.90,Default,,0,0,0,,You see? I told you. Daemons like you are\Na danger to human beings just by existing!
+Dialogue: 0,0:13:59.94,0:14:02.61,Default,,0,0,0,,Let's go, together! I came here for you!
+Dialogue: 0,0:14:04.23,0:14:06.73,Default,,0,0,0,,Anna? You remember me don’t you?
+Dialogue: 0,0:14:09.52,0:14:12.52,Default,,0,0,0,,Anna, we'll be together forever.
+Dialogue: 0,0:14:15.85,0:14:19.23,Default,,0,0,0,,Anna! Wait! Why are you? Come back!
+Dialogue: 0,0:14:36.31,0:14:39.56,Default,,0,0,0,,You will just make this\Nyoung boy’s life miserable!
+Dialogue: 0,0:14:47.77,0:14:48.69,Default,,0,0,0,,No, wait!
+Dialogue: 0,0:14:51.60,0:14:53.18,Default,,0,0,0,,Anna!
+Dialogue: 0,0:14:56.77,0:15:03.52,Default,,0,0,0,,Anna!
+Dialogue: 0,0:15:11.65,0:15:15.69,Default,,0,0,0,,Kento Tachibana, eleven years old. He's\Nbeen raising the storage daemon Anna.
+Dialogue: 0,0:15:15.77,0:15:19.85,Default,,0,0,0,,That's what he named her. It\Nseems he lost his mother, too.
+Dialogue: 0,0:15:20.56,0:15:23.10,Default,,0,0,0,,According to him, he got caught up in\Nattacks by daemon users who were after
+Dialogue: 0,0:15:23.19,0:15:25.73,Default,,0,0,0,,Anna.
+Dialogue: 0,0:15:26.40,0:15:30.73,Default,,0,0,0,,None of that's our fault at all!\NThe daemon users are responsible.
+Dialogue: 0,0:15:30.81,0:15:32.85,Default,,0,0,0,,Yes. A sad accident.
+Dialogue: 0,0:15:33.52,0:15:34.69,Default,,0,0,0,,Now watch this.
+Dialogue: 0,0:15:42.85,0:15:44.43,Default,,0,0,0,,Can he hear its screams?
+Dialogue: 0,0:15:45.44,0:15:47.61,Default,,0,0,0,,No, it's completely sound proof in\Nthere. And he can't see through this
+Dialogue: 0,0:15:47.69,0:15:49.86,Default,,0,0,0,,glass.
+Dialogue: 0,0:15:50.69,0:15:53.02,Default,,0,0,0,,He's a daemonium particle holder.
+Dialogue: 0,0:15:53.69,0:15:56.61,Default,,0,0,0,,Apparently, his brain has been corrupted.\NThe daemon that's inside of him is what
+Dialogue: 0,0:15:56.69,0:15:59.94,Default,,0,0,0,,caused it.
+Dialogue: 0,0:16:00.02,0:16:04.02,Default,,0,0,0,,That's why he sensed the daemon's\Ndanger signal when others can't.
+Dialogue: 0,0:16:04.85,0:16:07.64,Default,,0,0,0,,The boy can understand\Ndaemons and vice versa.
+Dialogue: 0,0:16:15.23,0:16:16.15,Default,,0,0,0,,Anna…
+Dialogue: 0,0:16:27.73,0:16:28.90,Default,,0,0,0,,Alright, get up, kid.
+Dialogue: 0,0:16:30.44,0:16:31.36,Default,,0,0,0,,Get changed.
+Dialogue: 0,0:16:32.65,0:16:35.11,Default,,0,0,0,,I've got orders from my superiors. I'm\Nsupposed to take custody of you, at least
+Dialogue: 0,0:16:35.19,0:16:37.65,Default,,0,0,0,,for a while.
+Dialogue: 0,0:16:40.02,0:16:40.85,Default,,0,0,0,,Why you?
+Dialogue: 0,0:16:42.15,0:16:44.53,Default,,0,0,0,,I'm Kokonoe. Use my name.
+Dialogue: 0,0:16:46.48,0:16:47.40,Default,,0,0,0,,No.
+Dialogue: 0,0:16:48.06,0:16:49.06,Default,,0,0,0,,He's disobedient, isn't he?
+Dialogue: 0,0:16:49.98,0:16:52.40,Default,,0,0,0,,Yagi, did you bring Karara?
+Dialogue: 0,0:16:52.48,0:16:53.48,Default,,0,0,0,,It's right here, sir.
+Dialogue: 0,0:16:54.23,0:16:55.15,Default,,0,0,0,,Karara.
+Dialogue: 0,0:16:56.81,0:16:57.85,Default,,0,0,0,,Kara.
+Dialogue: 0,0:16:59.31,0:17:01.48,Default,,0,0,0,,Thank you. Now get back to work.
+Dialogue: 0,0:17:01.56,0:17:02.39,Default,,0,0,0,,Right! Yes, sir!
+Dialogue: 0,0:17:03.85,0:17:05.23,Default,,0,0,0,,Karara, bring him back.
+Dialogue: 0,0:17:06.02,0:17:07.23,Default,,0,0,0,,Karara!
+Dialogue: 0,0:17:09.90,0:17:10.78,Default,,0,0,0,,What's happening?!
+Dialogue: 0,0:17:13.69,0:17:18.69,Default,,0,0,0,,Convenient, huh? That daemon's actually\Nbeen used by some countries' militaries.
+Dialogue: 0,0:17:19.23,0:17:21.23,Default,,0,0,0,,Makes it easier to deal with POWs.
+Dialogue: 0,0:17:27.90,0:17:29.23,Default,,0,0,0,,Where's Ms. Kaede?
+Dialogue: 0,0:17:29.31,0:17:31.06,Default,,0,0,0,,She's been returned to the chairman.
+Dialogue: 0,0:17:31.85,0:17:33.85,Default,,0,0,0,,I don't know what\Nhappened to her servant daemon.
+Dialogue: 0,0:17:34.73,0:17:36.36,Default,,0,0,0,,And Ms. Ichinose?
+Dialogue: 0,0:17:36.44,0:17:40.65,Default,,0,0,0,,That woman who was working with her?\NDon't worry, she won't be treated badly.
+Dialogue: 0,0:17:41.23,0:17:44.44,Default,,0,0,0,,Kaede testified that she\Nforced her to do her bidding.
+Dialogue: 0,0:17:58.02,0:17:58.85,Default,,0,0,0,,Eat up.
+Dialogue: 0,0:18:02.10,0:18:04.14,Default,,0,0,0,,Why you, old man? Why do\Nyou have to take care of me?
+Dialogue: 0,0:18:04.23,0:18:08.02,Default,,0,0,0,,- Old man?!\N- Please, just leave us alone!
+Dialogue: 0,0:18:08.10,0:18:09.93,Default,,0,0,0,,I can't do that.
+Dialogue: 0,0:18:10.52,0:18:11.94,Default,,0,0,0,,Normally, you'd be in a facility.
+Dialogue: 0,0:18:13.77,0:18:16.77,Default,,0,0,0,,But you were released,\Nunder my supervision.
+Dialogue: 0,0:18:16.85,0:18:18.23,Default,,0,0,0,,Count yourself lucky.
+Dialogue: 0,0:18:19.06,0:18:22.02,Default,,0,0,0,,I can't be stuck here like this!\NI have to go and look for Anna!
+Dialogue: 0,0:18:26.85,0:18:30.43,Default,,0,0,0,,I don't know what got into her.\NDoesn't she like me anymore…?
+Dialogue: 0,0:18:55.44,0:18:56.44,Default,,0,0,0,,Mou?

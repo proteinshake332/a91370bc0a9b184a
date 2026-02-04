@@ -1,0 +1,14 @@
+Video URL:
+https://proteinshake332.github.io/player/?list=https://raw.githubusercontent.com/proteinshake332/a91370bc0a9b184a/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://proteinshake332.github.io/player/?list=https://raw.githubusercontent.com/proteinshake332/a91370bc0a9b184a/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English (SDH)): https://user-images.lasyhost.tech/subtitles/b225e7ca46c2a33b4ad6794e5337c852.ass
+  - eng (English): https://user-images.lasyhost.tech/subtitles/b9854a542d69dbc58682ddcb8096f97b.ass
+  - eng (English): https://user-images.lasyhost.tech/subtitles/8a19911c40cd8e77e85fc86ef6ec402f.ass
+  - unknown (Filipino): https://user-images.lasyhost.tech/subtitles/4f3d1cf0bec745996f387b418ba69e8c.ass
+  - unknown (Malay): https://user-images.lasyhost.tech/subtitles/eeabb42231254a0045e277ef4677ad2d.ass
+  - jpn (Japanese (Forced)): https://user-images.lasyhost.tech/subtitles/05db8d67de3e191d9f497a22d1bc8f01.ass
+  - jpn (Japanese (SDH)): https://user-images.lasyhost.tech/subtitles/0456ac13aa607c905c2ca438ea58df00.ass
